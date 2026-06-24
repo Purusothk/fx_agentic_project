@@ -1,0 +1,14 @@
+
+version: '3'
+services:
+  postgres:
+    image: postgres:15
+
+  mongodb:
+    image: mongo:6
+
+  redis:
+    image: redis:7
+
+  kafka:
+    image: bitnami/kafka:latest
